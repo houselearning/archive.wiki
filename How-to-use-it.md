@@ -1,0 +1,2 @@
+# How do you use the archive?
+To use the archive, simply download any item here by clicking the download button on the top bar. HouseLearning doesn't care what you do with these projects. They are unused.
